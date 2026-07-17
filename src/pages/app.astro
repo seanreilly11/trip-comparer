@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import App from '../components/react/App.tsx';
+---
+
+<Layout title="Trip Ledger — your comparison">
+  <!--
+    The comparator is the one fully client-rendered surface: a React island.
+    client:load so it hydrates immediately (this route is the interactive tool,
+    not a content page).
+  -->
+  <App client:load />
+</Layout>
